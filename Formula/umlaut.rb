@@ -1,25 +1,25 @@
 class Umlaut < Formula
   desc "Generates PlantUML class diagrams from source code"
   homepage "https://github.com/nWidart/umlaut"
-  version "0.1.0"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/nWidart/umlaut/releases/download/v0.1.0/umlaut-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "358410d146a1551d1f25c0f11d8fc24cc3f5598a2911d98e2efcaff2e315cd52"
+      url "https://github.com/nWidart/umlaut/releases/download/v0.3.0/umlaut-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "9f65d210db88ebaeca39d55b068253f00e2c40a5a8a4ce097638d8d7fb22d294"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nWidart/umlaut/releases/download/v0.1.0/umlaut-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "9e83ad2d82f7baae9bddc615457b0b18e39733957c1e411f7ba6aa4eb7726691"
+      url "https://github.com/nWidart/umlaut/releases/download/v0.3.0/umlaut-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "f59d573669b111e0004e118bdd891f00a2ca61a5063d830411e9e8734dc44b8a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/nWidart/umlaut/releases/download/v0.1.0/umlaut-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4f926723971ce0a5dc74cb4da97f1acc68479978663dc5c21acaea675a412eca"
+      url "https://github.com/nWidart/umlaut/releases/download/v0.3.0/umlaut-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "9c77806a34381087eec94c55345a65aee31da65aee3d5081aaedd202d9ccc51a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nWidart/umlaut/releases/download/v0.1.0/umlaut-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "14663e0fe26fa2d800c2ac94226672d94bf4d58d14378da3c2ef4b242986d77f"
+      url "https://github.com/nWidart/umlaut/releases/download/v0.3.0/umlaut-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "036ed8944c5d57286eb38f33cffab54b682cd42066701c420b9864cc7bb4d6e6"
     end
   end
   license "MIT"
