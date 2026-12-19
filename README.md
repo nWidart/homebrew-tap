@@ -10,4 +10,4 @@ brew install nwidart/tap/phpc
 phpc doctor
 ```
 
-The formula keeps PHP and its headers private to the SDK. Local builds require the [target C toolchain and system libraries](https://github.com/nWidart/phpc/blob/main/docs/sdk.md#choose-a-target).
+The formula keeps PHP and its headers private to the SDK. Local builds require the [target C toolchain and system libraries](https://nwidart.github.io/phpc/guides/sdk/#choose-a-target).
