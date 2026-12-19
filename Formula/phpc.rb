@@ -1,21 +1,21 @@
 class Phpc < Formula
   desc "Compile selected PHP functions and package PHP applications"
   homepage "https://github.com/nWidart/phpc"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm
     url "https://github.com/nWidart/phpc/releases/download/v#{version}/phpc-sdk-v#{version}-aarch64-apple-darwin.tar.gz"
-    sha256 "6454d720773c91c85e45036da436738fdc1cd0a84d2f4081dcff7f2fdcc1e958"
+    sha256 "fb5dfc0c88f6110b5ac701ec0a63d34ae62bd6c17f403c2ed66880c6c45cd42e"
   end
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/nWidart/phpc/releases/download/v#{version}/phpc-sdk-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "39a8051bde47b1538a58ad2d2351a3293e914e6acfbba059a6cfad32ef11b6ff"
+      sha256 "115cb9e68656481f5dff8ea2c1b36ce914e8d06aaf168acaf76aa117633473f4"
     else
       url "https://github.com/nWidart/phpc/releases/download/v#{version}/phpc-sdk-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7f72c4652225376e4acc1b40df5cd7ae246181da35dec137f224b9d979bbfae3"
+      sha256 "c2f9af75b8f7b4f8f4009b0cd227e09c1be503c5619a4922e7bd85230eccb9a1"
     end
   end
 
@@ -26,6 +26,7 @@ class Phpc < Formula
 
   test do
     assert_equal "phpc #{version}", shell_output("#{bin}/phpc --version").strip
+    assert_match "compile --docker", shell_output("#{bin}/phpc --help")
     assert_match "OK  phpc compile", shell_output("#{bin}/phpc doctor")
   end
 end
