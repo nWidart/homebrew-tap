@@ -1,25 +1,25 @@
 class Herdview < Formula
   desc "Live CPU and memory per coding agent, in your terminal"
   homepage "https://github.com/nWidart/herdview"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/nWidart/herdview/releases/download/v0.1.0/herdview-aarch64-apple-darwin.tar.xz"
-      sha256 "9420cde43ac678d45f3fe4e297b72ac30fd871193e151f882246a69106fb268b"
+      url "https://github.com/nWidart/herdview/releases/download/v0.1.1/herdview-aarch64-apple-darwin.tar.xz"
+      sha256 "c43363c92ebb799f9020912ba3f1a7a4184210780998da15f6236cfe4e207986"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nWidart/herdview/releases/download/v0.1.0/herdview-x86_64-apple-darwin.tar.xz"
-      sha256 "b99fd9a34d50b9b4c7c06a24b2cf41550ece561cce68b419196c7e314f6e3a2b"
+      url "https://github.com/nWidart/herdview/releases/download/v0.1.1/herdview-x86_64-apple-darwin.tar.xz"
+      sha256 "3e7c9b96a68843eb7dfa95d3b98ac60d960ca043851e75a712c95f22ad2e1675"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/nWidart/herdview/releases/download/v0.1.0/herdview-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "93fc756cad0f9cf309f1a60c6ee058583902989b4bc73f3d9417719a41d72cae"
+      url "https://github.com/nWidart/herdview/releases/download/v0.1.1/herdview-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "60c129d70703e6d6bb13b93971555ef00e34677ca536104213d567526efff144"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nWidart/herdview/releases/download/v0.1.0/herdview-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "620a6c2e5f867b2e15f49f8ae139c4ff433cc959facee25968765659e147d3c5"
+      url "https://github.com/nWidart/herdview/releases/download/v0.1.1/herdview-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f5c5211ce85df10245b0cfb23991c1e956041912181a12b6ed006a3245876c9e"
     end
   end
   license "MIT"
